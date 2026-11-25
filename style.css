@@ -1,0 +1,36 @@
+/* Miru site: Milk & Ink, the app's own palette and type (milk paper, one ink blue, rounded heavy headings). */
+:root { --milk: #F5F2EA; --ink: #2131D8; --deep: #121C8A; --track: rgba(33, 49, 216, 0.12); }
+* { box-sizing: border-box; }
+html { background: var(--milk); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 500 18px/1.6 ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif; }
+a { color: var(--ink); text-underline-offset: 3px; }
+a:hover { color: var(--deep); }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--ink); color: var(--milk); padding: 8px 14px; border-radius: 20px; }
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 0; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; text-decoration: none; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 0 0 1px var(--track); }
+nav.pills { display: flex; gap: 8px; flex-wrap: wrap; }
+nav.pills a { border: 2px solid var(--ink); border-radius: 22px; padding: 6px 16px; font-weight: 800; font-size: 15px; text-decoration: none; }
+nav.pills a[aria-current="page"] { background: var(--ink); color: var(--milk); }
+h1 { font-size: clamp(40px, 9vw, 72px); line-height: 1; font-weight: 900; letter-spacing: -1.5px; margin: 40px 0 16px; }
+h2 { font-size: 26px; font-weight: 800; margin: 44px 0 8px; line-height: 1.2; }
+h3 { font-size: 19px; font-weight: 800; margin: 26px 0 4px; }
+p, li { color: var(--ink); }
+.lead { font-size: 21px; font-weight: 600; }
+.quiet { opacity: 0.78; }
+.card { background: var(--track); border-radius: 24px; padding: 18px 22px; margin: 20px 0; }
+.hero { text-align: center; padding: 30px 0 10px; }
+.hero img.icon { width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 18px 40px rgba(18, 28, 138, 0.18); }
+.hero h1 { margin-top: 22px; }
+.numerals { display: flex; justify-content: center; gap: 28px; margin: 30px 0 6px; }
+.numerals span { font-size: clamp(64px, 16vw, 120px); font-weight: 900; line-height: 0.9; letter-spacing: -4px; }
+.numerals small { font-size: 22px; font-weight: 800; letter-spacing: 0; margin-left: 6px; }
+.badge { display: inline-block; margin-top: 18px; background: var(--ink); color: var(--milk); border-radius: 26px; padding: 12px 24px; font-weight: 800; }
+ul.feat { list-style: none; padding: 0; }
+ul.feat li { padding: 12px 0; border-bottom: 2px solid var(--track); }
+ul.feat li:last-child { border-bottom: 0; }
+footer { margin: 64px 0 40px; font-size: 15px; opacity: 0.8; }
+footer a { margin-right: 14px; }
+@media (prefers-reduced-motion: no-preference) { nav.pills a { transition: background 0.15s, color 0.15s; } }
